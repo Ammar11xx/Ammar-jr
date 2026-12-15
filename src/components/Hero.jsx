@@ -1,8 +1,9 @@
 import { profile } from '../data/portfolio'
+import ammarImage from '../assets/ammar.jpg'
 
 function Hero() {
   return (
-    <section className="hero">
+    <section className="hero hero-bold">
       <div className="hero-copy">
         <span className="eyebrow">
           <span className="status-dot"></span>
@@ -57,71 +58,22 @@ function Hero() {
 
       <div className="hero-art">
         <div className="hero-glow"></div>
+
         <div className="orbit orbit-one"></div>
         <div className="orbit orbit-two"></div>
 
-        <div className="code-window">
-          <div className="window-top">
-            <div className="window-dots">
-              <i></i>
-              <i></i>
-              <i></i>
-            </div>
+        <div className="hero-photo">
+          <img
+            src={ammarImage}
+            alt="عمار - Junior Full Stack Developer"
+            className="hero-photo-image"
+          />
 
-            <span>developer.js</span>
-            <span className="window-lock">● Online</span>
-          </div>
+          <div className="hero-photo-overlay"></div>
 
-          <div className="code-content">
-            <div className="code-line">
-              <span className="line-no">01</span>
-              <span className="code-purple">const</span> developer = {'{'}
-            </div>
-
-            <div className="code-line indent">
-              <span className="line-no">02</span>
-              name: <span className="code-green">'{profile.name}'</span>,
-            </div>
-
-            <div className="code-line indent">
-              <span className="line-no">03</span>
-              role: <span className="code-green">'Full Stack Developer'</span>,
-            </div>
-
-            <div className="code-line indent">
-              <span className="line-no">04</span>
-              frontend: <span className="code-blue">'React'</span>,
-            </div>
-
-            <div className="code-line indent">
-              <span className="line-no">05</span>
-              backend: <span className="code-blue">'Node.js'</span>,
-            </div>
-
-            <div className="code-line indent">
-              <span className="line-no">06</span>
-              database: <span className="code-blue">'MongoDB'</span>,
-            </div>
-
-            <div className="code-line indent">
-              <span className="line-no">07</span>
-              passion: <span className="code-green">'Building products'</span>
-            </div>
-
-            <div className="code-line">
-              <span className="line-no">08</span>
-              {'}'}
-              <span className="code-cursor">▋</span>
-            </div>
-          </div>
-
-          <div className="window-bottom">
-            <span>
-              <i></i>
-              Ready to build something great
-            </span>
-
-            <span>JavaScript</span>
+          <div className="hero-photo-caption">
+            <span className="status-dot"></span>
+            Building my future with code
           </div>
         </div>
 
@@ -135,6 +87,11 @@ function Hero() {
 
         <div className="floating-chip chip-db">
           <b>◈</b> MongoDB
+        </div>
+
+        <div className="hero-floating-label">
+          <span>01</span>
+          DEVELOPER PORTFOLIO
         </div>
       </div>
 
